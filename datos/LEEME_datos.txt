@@ -1,0 +1,27 @@
+TABLAS DE DATOS (se pueden editar con Excel o con el Bloc de notas)
+===================================================================
+Después de editar un archivo, usa el botón «Recargar tablas (CSV)» del programa (o reinicia el programa).
+Se acepta separador coma (,) o punto y coma (;). Con punto y coma se aceptan decimales con coma (12,5).
+No cambies los nombres de las columnas de la primera fila.
+
+herramientas_punta.csv    Fresas planas no indexables de NX
+    libref, diametro, longitud_filo (FL), radio_esquina (R), filos (z), numero_T
+herramientas_t.csv        Fresas para ranura en T
+    libref, diametro (D de la cabeza), diametro_cuello (ND), espesor (FL), filos (z), numero_T
+herramientas_chaflan.csv  Fresas de chaflán
+    libref, diametro, longitud_filo, longitud_chaflan (C, axial), angulo (B, grados), radio_inferior, filos (z), numero_T
+materiales.csv           Materiales de la placa
+    material, vc_min, vc_max (velocidad de corte, m/min), fz_min, fz_max (avance por diente / diámetro, mm por mm)
+operaciones.csv          Factores de corte por operación (1 = punta, 2 = fresa T, 3 = chaflán)
+    operacion, fv (multiplica la Vc), ffz (multiplica fz), dref_max (tope del diámetro para fz; vacío = sin tope)
+
+portaherramientas.csv    Portaherramientas (se modelan como un cilindro sobre la cara del voladizo)
+    nombre, diametro (mm), longitud (mm)       <- los incluidos son EJEMPLOS: reemplázalos con los de tu biblioteca de NX
+maquina.csv              Datos de la máquina (parametro, valor, descripcion): recorridos X/Y/Z, velocidad de rápido,
+    tiempo de cambio de herramienta y tarifa por hora (0 = no calcular costo). No cambies los nombres de los parámetros.
+
+NOTAS
+  - numero_T es el número de herramienta del programa y también su offset de longitud H (M6T111 y G43H111).
+    Debe ser ÚNICO en todas las tablas de herramientas. Si en NX la herramienta tiene otro número, cámbialo aquí.
+  - filos: solo la fresa NXT0205_001 está confirmada (6 filos). Los demás son SUPUESTOS: verifícalos en NX.
+  - Los valores de los materiales son de REFERENCIA: contrástalos con el catálogo de tus herramientas.

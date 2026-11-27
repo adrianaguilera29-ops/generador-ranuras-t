@@ -1,0 +1,8 @@
+material,vc_min,vc_max,fz_min,fz_max
+Aluminio 6061,250,500,0.008,0.015
+Laton de corte libre,150,300,0.008,0.015
+Acero bajo carbono 1018/1020,120,200,0.005,0.01
+Acero medio carbono 1045,100,170,0.004,0.008
+Acero aleado 4140 (28-32 HRC),80,130,0.003,0.007
+Acero inoxidable 304,60,110,0.003,0.006
+Fundicion gris,100,180,0.005,0.01

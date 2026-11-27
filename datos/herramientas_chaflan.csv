@@ -1,0 +1,5 @@
+libref,diametro,longitud_filo,longitud_chaflan,angulo,radio_inferior,filos,numero_T
+NXT0205_001,12,25,4.5,45,0,6,301
+NXT0205_002,10,25,7.35,30,0,6,302
+ugt0205_001,20,50,8.5,45,0,6,303
+ugt0205_002,15,50,2.75,45,0,6,304

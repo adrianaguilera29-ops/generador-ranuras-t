@@ -1,0 +1,7 @@
+parametro,valor,descripcion
+recorrido_x,800,Recorrido de la maquina en X (mm)
+recorrido_y,500,Recorrido de la maquina en Y (mm)
+recorrido_z,500,Recorrido de la maquina en Z (mm)
+rapido_mm_min,10000,Velocidad de los movimientos rapidos G0 (mm/min)
+cambio_herramienta_s,8,Tiempo de cada cambio de herramienta (segundos)
+tarifa_hora,0,Costo de la maquina por hora (0 = no calcular costo)
